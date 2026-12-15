@@ -10,21 +10,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                414 commits         ████████░░░░░░░░░░░░░░░░░   30.80 % 
-🌆 Daytime                507 commits         █████████░░░░░░░░░░░░░░░░   37.72 % 
-🌃 Evening                303 commits         ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
-🌙 Night                  120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+🌞 Morning                415 commits         ████████░░░░░░░░░░░░░░░░░   30.79 % 
+🌆 Daytime                508 commits         █████████░░░░░░░░░░░░░░░░   37.69 % 
+🌃 Evening                305 commits         ██████░░░░░░░░░░░░░░░░░░░   22.63 % 
+🌙 Night                  120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.17 % 
-Tuesday                  78 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
-Wednesday                525 commits         ██████████░░░░░░░░░░░░░░░   39.06 % 
-Thursday                 333 commits         ██████░░░░░░░░░░░░░░░░░░░   24.78 % 
-Friday                   58 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
-Saturday                 53 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 % 
-Sunday                   120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+Monday                   177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
+Tuesday                  82 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Wednesday                525 commits         ██████████░░░░░░░░░░░░░░░   38.95 % 
+Thursday                 333 commits         ██████░░░░░░░░░░░░░░░░░░░   24.70 % 
+Friday                   58 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
+Saturday                 53 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
+Sunday                   120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
 ```
 
 
@@ -34,14 +34,17 @@ Sunday                   120 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-conf                     4 mins              ███████████████████████░░   92.23 % 
-Markdown                 0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
+Python                   2 hrs 7 mins        ██████████████░░░░░░░░░░░   55.68 % 
+Go                       1 hr 1 min          ███████░░░░░░░░░░░░░░░░░░   26.71 % 
+Markdown                 30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
+YAML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+Lua                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
 
 🔥 Editors: 
-Neovim                   5 mins              █████████████████████████   100.00 % 
+Neovim                   3 hrs 49 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    5 mins              █████████████████████████   100.00 % 
+Linux                    3 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -51,7 +54,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 08/12/2026 06:11:16 UTC
+ Last Updated on 15/12/2026 14:16:18 UTC
 <!--END_SECTION:waka-->
 
 <h1></h1>

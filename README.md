@@ -5,26 +5,26 @@
 <h1></h1>
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                415 commits         ████████░░░░░░░░░░░░░░░░░   30.76 % 
-🌆 Daytime                509 commits         █████████░░░░░░░░░░░░░░░░   37.73 % 
-🌃 Evening                305 commits         ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
-🌙 Night                  120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+🌞 Morning                415 commits         ████████░░░░░░░░░░░░░░░░░   30.72 % 
+🌆 Daytime                510 commits         █████████░░░░░░░░░░░░░░░░   37.75 % 
+🌃 Evening                305 commits         ██████░░░░░░░░░░░░░░░░░░░   22.58 % 
+🌙 Night                  121 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
-Tuesday                  82 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
-Wednesday                525 commits         ██████████░░░░░░░░░░░░░░░   38.92 % 
-Thursday                 333 commits         ██████░░░░░░░░░░░░░░░░░░░   24.68 % 
+Monday                   177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
+Tuesday                  83 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+Wednesday                525 commits         ██████████░░░░░░░░░░░░░░░   38.86 % 
+Thursday                 333 commits         ██████░░░░░░░░░░░░░░░░░░░   24.65 % 
 Friday                   59 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
-Saturday                 53 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
-Sunday                   120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+Saturday                 54 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Sunday                   120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
 ```
 
 
@@ -34,16 +34,13 @@ Sunday                   120 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Go                       2 hrs 26 mins       ████████████████████████░   95.78 % 
-YAML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
-gosum                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Neovim                   2 hrs 32 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    2 hrs 32 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
@@ -53,7 +50,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 22/12/2026 00:54:15 UTC
+ Last Updated on 29/12/2026 02:02:02 UTC
 <!--END_SECTION:waka-->
 
 <h1></h1>
